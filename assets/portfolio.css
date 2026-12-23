@@ -186,9 +186,9 @@ p { max-width: var(--measure); }
 .outcome strong { display: block; margin-bottom: 3px; color: var(--navy); font-size: .8rem; letter-spacing: .03em; text-transform: uppercase; }
 .portfolio-actions { margin-top: 28px; }
 .workflow-section { background: var(--surface); }
-.workflow-steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; margin: 0; padding: 0; list-style: none; counter-reset: workflow; }
-.workflow-steps li { position: relative; display: flex; flex-direction: column; gap: 7px; min-height: 112px; padding: 18px 14px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--page); counter-increment: workflow; }
-.workflow-steps li::before { content: counter(workflow); display: grid; place-items: center; width: 28px; height: 28px; margin-bottom: 2px; border-radius: 50%; background: var(--navy); color: #fff; font-size: .84rem; font-weight: 750; }
+.workflow-steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; margin: 0; padding: 0; list-style: none; }
+.workflow-steps li { position: relative; display: flex; flex-direction: column; gap: 7px; min-height: 112px; padding: 18px 14px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--page); }
+.workflow-number { display: grid; place-items: center; width: 28px; height: 28px; margin-bottom: 2px; border-radius: 50%; background: var(--navy); color: #fff; font-size: .84rem; font-weight: 750; }
 .workflow-steps li:not(:last-child)::after { content: "→"; position: absolute; top: 48%; right: -16px; z-index: 1; color: var(--accent); font-size: 1.2rem; font-weight: 800; }
 .workflow-steps strong { color: var(--navy); font-size: .9rem; line-height: 1.35; }
 .workflow-steps span { color: var(--muted); font-size: .82rem; line-height: 1.4; }
