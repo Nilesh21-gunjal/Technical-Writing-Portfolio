@@ -13,9 +13,7 @@ Bengaluru, India · Open to remote opportunities and relocation to Pune/Mumbai
 
 ## Profile
 
-I am a Senior Technical Writer with **7+ years of experience** writing API, developer, user, installation, administrator, maintenance, and release documentation for enterprise software, connected-device platforms, industrial systems, and engineering products.
-
-My work connects product behavior and engineering source data to procedures, references, examples, and release content for developers, administrators, users, and reviewers.
+I architect API portals, Docs-as-Code pipelines, and AI-ready content systems that accelerate developer onboarding and reduce engineering support friction. With 7+ years of experience across enterprise SaaS, connected-device platforms, and regulated engineering systems, I connect product behavior and engineering source data to scalable developer, administrator, and release documentation.
 
 Across these projects, I:
 
@@ -59,9 +57,8 @@ Human-in-the-loop AI assistance, source verification, data minimization, AI-use 
 
 | Project | Audience | What it demonstrates |
 |---|---|---|
-| [Device Operations API](./API-Documentation/README.md) | Developers and integration teams | OpenAPI 3.0.3, authentication, device lifecycle, telemetry, alerts, pagination, validation, reusable schemas, errors, Swagger UI, and transparent sample-scope measures |
+| [Device Operations API](./API-Documentation/README.md) | Developers and integration teams | OpenAPI 3.0.3, authentication, device lifecycle, telemetry, alerts, pagination, validation, reusable schemas, errors, Swagger UI, and sample-scope notes |
 | [Docs-as-Code guide](./GitHub%20for%20Technical%20Writers%20-%20A%20Beginner%E2%80%99s%20Guide%20to%20Docs-as-Code/README.md) | Technical writers and documentation contributors | Information architecture, task/concept/reference organization, Git workflows, pull requests, review, and publishing |
-| [Word transition guide](./Microsoft%20Word%202010%20to%20Microsoft%20365%20Transition%20Guide/Transition%20Guide%20-%20Microsoft%20Word%202010%20to%20Microsoft%20365.md) | Business users and support teams | Audience definition, task-based procedures, screenshots, expected results, and user-focused information design |
 | [Release notes sample](./samples/release-notes/Device%20Operations%20API%20v2.1.0%20Release%20Notes.md) | Administrators and developers | Feature impact, compatibility, upgrade guidance, structured errors, known issues, and action-oriented release communication |
 | [Administrator guide sample](./samples/admin-guide/Device%20Operations%20Platform%20Administrator%20Guide.md) | Platform administrators | Prerequisites, configuration procedures, verification steps, permissions, and troubleshooting |
 | [Aviation and industrial case study](./case-studies/aviation-and-industrial-documentation.md) | Technicians, service engineers, and reviewers | NDA-safe documentation planning, engineering-change impact analysis, structured content, illustrations, SME collaboration, and evidence-led quality outcomes |
@@ -88,25 +85,24 @@ I use this workflow when I start or update a documentation set:
 | Collaboration | Jira, Confluence, Microsoft Word, Outlook, Agile/Scrum, SDLC, DDLC |
 | Structured authoring | PTC Arbortext, Adobe FrameMaker, conref, single sourcing, conditional content |
 | Quality and style | Microsoft Manual of Style, ASD-STE100 principles, terminology management, peer review |
+| AI & Content Ops | RAG-ready Markdown, semantic chunking, metadata governance, Vale linting, OpenAPI 3.0 validation, human-in-the-loop AI drafting |
 
 ## Professional experience
 
 ### Senior Technical Writer, Cuculus India Pvt. Ltd.
 **August 2024 – Present · Bengaluru**
 
-- Own end-to-end documentation for connected-device and enterprise software, including user manuals, API documentation, installation and administrator guides, and release notes.
-- Author Markdown and reStructuredText content in VS Code, manage version control and review workflows through Git/GitHub, and align documentation with software release cycles.
-- Publish documentation for web and PDF delivery and collaborate with engineering, product, QA, and DevOps teams in Agile/Scrum environments.
-- Translate complex device communication, integration, performance, security, alarm, and troubleshooting concepts for global technical and non-technical audiences.
-- Mentor junior writers and lead documentation reviews for consistency, completeness, and technical accuracy.
+- Author and maintain API and administrator documentation for connected-device deployments across enterprise platforms.
+- Coordinate developer SME reviews through GitLab merge request workflows to resolve documentation changes ahead of release.
+- Manage Markdown and reStructuredText guides in Git-based CI/CD publishing workflows aligned with product releases.
 
 ### Technical Writer, HCL Technologies
 **August 2022 – August 2024 · Bengaluru**
 
 - Owned documentation for SaaS products across multiple release cycles, including user guides, installation manuals, release notes, and API documentation.
 - Structured concept, task, and reference topics using Oxygen XML, PTC Arbortext, Adobe FrameMaker, XML/SGML, Confluence, and Microsoft Word.
-- Applied reuse and Information Mapping principles across structured documentation. [NEEDS REAL DETAIL: what was reused and what changed as a result]
-- Collaborated with development, QA, and product teams within SDLC and DDLC frameworks.
+- Applied modular DITA/XML topic architecture, conref-based single sourcing, and Information Mapping principles to eliminate duplication and maintain consistent multi-version documentation.
+- Partnered with developers, QA engineers, and product managers in sprint reviews to resolve documentation gaps before release sign-off.
 
 ### Technical Writer, Cyient Ltd. | Client: Honeywell
 **June 2021 – August 2022 · Hyderabad**
