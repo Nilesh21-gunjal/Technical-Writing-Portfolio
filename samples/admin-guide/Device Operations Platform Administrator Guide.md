@@ -1,4 +1,4 @@
-# Device Operations Platform: Administrator Guide Sample
+# Device Operations Platform administrator guide sample
 
 > This independent portfolio sample uses fictional systems and data. It covers prerequisites, task steps, verification, and troubleshooting.
 
@@ -8,40 +8,40 @@ Use this procedure to create a threshold alert for an active device.
 
 ### Before you begin
 
-- Confirm that you have an administrator token.
-- Confirm the device is registered and has an `active` status.
-- Confirm the threshold value uses the device metric's configured unit.
+- Verify that you have an administrator token.
+- Verify that the device is registered and has an `active` status.
+- Verify that the threshold value uses the device metric's configured unit.
 
 ### Procedure
 
 1. Open the **Alert rules** page.
 2. Select **Create alert rule**.
-3. Enter a name that identifies the device and condition, for example `DEV-2024-001842-temperature`.
+3. Type a name that identifies the device and condition, such as `DEV-2024-001842-temperature`.
 4. Select **Temperature** as the metric.
-5. Enter the threshold value and evaluation interval.
+5. Type the threshold value and evaluation interval.
 6. Select the notification channels.
 7. Select **Save**.
 
 ### Verify the configuration
 
 1. Open the device's **Alert rules** tab.
-2. Confirm that the rule status is **Enabled**.
-3. Confirm that the threshold, evaluation interval, and notification channels are correct.
+2. Verify that the rule status is **Enabled**.
+3. Verify that the threshold, evaluation interval, and notification channels are correct.
 4. Record the configuration change in the administrator audit log.
 
 ## Troubleshooting
 
 ### The alert rule is not enabled
 
-Confirm that the device is active and that the threshold is valid for the selected metric. If the rule remains disabled, review the audit log using the request ID.
+Verify that the device is active and that the threshold is valid for the selected metric. If the rule remains disabled, review the audit log by request ID.
 
 ### Notifications are not delivered
 
-Confirm that the notification endpoint is reachable and that the configured recipient has not been disabled. Review the delivery status before creating a duplicate rule.
+Verify that the notification endpoint is reachable and that the configured recipient is enabled. Review the delivery status before you create another rule.
 
 ### The threshold cannot be saved
 
-Check that the value is within the supported range and that the administrator token has permission to change alert configuration.
+Verify that the value is within the supported range and that the administrator token has permission to change alert configuration.
 
 ## Related documentation
 

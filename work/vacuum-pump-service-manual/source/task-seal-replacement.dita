@@ -8,10 +8,12 @@
       <step><cmd>Remove the guard and access cover.</cmd></step>
       <step><cmd>Loosen the retainer screws in an alternating sequence.</cmd></step>
       <step><cmd>Withdraw the cartridge along the shaft without scoring the sleeve.</cmd></step>
-      <step props="VSH-450A"><cmd>Fit standard seal cartridge item 08.</cmd></step>
-      <step props="VSH-450B VSH-450C"><cmd>Fit enhanced seal cartridge item 09.</cmd></step>
+      <step props="VSH-450A"><cmd>Install standard seal cartridge item 08.</cmd></step>
+      <step props="VSH-450B VSH-450C"><cmd>Install enhanced seal cartridge item 09.</cmd></step>
       <step><cmd>Torque the retainer screws alternately to 15 N·m.</cmd></step>
-      <step><cmd>Restore the cover and guard. Complete the functional test.</cmd></step>
+      <step><cmd>Install the access cover.</cmd></step>
+      <step><cmd>Install the coupling guard.</cmd></step>
+      <step><cmd>Complete the functional test.</cmd></step>
     </steps>
   </taskbody>
 </task>

@@ -1,4 +1,4 @@
-# Troubleshooting the Documentation Workflow
+# Troubleshoot the documentation workflow
 
 ## Broken local link
 
@@ -32,4 +32,4 @@
 
 ## Next topic
 
-Continue to [Additional Resources](./Additional%20Resources.md).
+Continue to [Additional resources](./Additional%20Resources.md).

@@ -1,5 +1,5 @@
 
-# Introduction to GitHub for Technical Writers
+# Introduction to GitHub for technical writers
 
 ## Overview
 GitHub hosts Git repositories and provides the review and publishing features used in a **Docs-as-Code approach**. In this approach, writers author, review, version, and publish documentation with the same workflow used for software development.
@@ -8,7 +8,7 @@ With GitHub, a documentation team can track document changes, review them with e
 
 ---
 
-## Purpose of This Guide
+## Purpose of this guide
 Use this guide to move a documentation project to a GitHub-based workflow. You will learn how to:
 - Understand the core concepts of Git and GitHub  
 - Create and manage documentation using version control  
@@ -19,7 +19,7 @@ By the end, you will have created and updated a documentation project on GitHub 
 
 ---
 
-## Target Audience
+## Target audience
 This guide is for:
 - Technical writers and documentation specialists transitioning from traditional tools (such as Microsoft Word or Confluence) to Docs-as-Code workflows  
 - Content managers working in software or product development environments  
@@ -29,14 +29,14 @@ No prior experience with Git, GitHub, or programming is required.
 
 ## Scope
 
-### This Guide Covers:
+### This guide covers
 - GitHub repositories: creating and managing repositories for documentation projects.
 - Git fundamentals: applying core Git commands to write and update content.
 - Collaboration workflows: using pull requests, branches, and code reviews.
 - Publishing: deploying documentation as a website using GitHub Pages.
 - Best practices: writing, structuring, and maintaining documentation in GitHub.
 
-### This Guide Does Not Cover:
+### This guide does not cover
 - Advanced Git commands or complex branching strategies.  
 - CI/CD pipeline configurations.  
 - Software development or programming concepts.  
@@ -52,7 +52,7 @@ No prior knowledge of Git or programming is required.
 
 ---
 
-## Notes and Conventions
+## Notes and conventions
 This guide uses the following callout types:
 
 > ⚠️ **Warning**  
@@ -66,7 +66,7 @@ This guide uses the following callout types:
 
 ---
 
-## Guide Structure
+## Guide structure
 This guide is organized into the following sections:
 1. **Getting Started with GitHub:** create an account and understand the interface.
 2. **Setting Up a Documentation Repository:** initialize and structure your project.

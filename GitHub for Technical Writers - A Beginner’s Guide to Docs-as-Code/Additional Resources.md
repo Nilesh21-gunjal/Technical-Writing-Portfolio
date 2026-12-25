@@ -1,4 +1,4 @@
-# Additional Resources
+# Additional resources
 
 ## GitHub documentation
 
@@ -8,8 +8,10 @@
 
 ## Writing and style
 
-- Microsoft Writing Style Guide
-- ASD-STE100 Simplified Technical English
+- [Editorial standards for this portfolio](../../docs/editorial-standards.md)
+- Microsoft Manual of Style, fourth edition, for software and product documentation
+- [Google Developer Documentation Style Guide](https://developers.google.com/style) for software and API topics
+- ASD-STE100 Issue 9 for the hardware sample's procedures and terminology
 - Project terminology and product glossaries maintained by the documentation team
 
 ## Suggested practice

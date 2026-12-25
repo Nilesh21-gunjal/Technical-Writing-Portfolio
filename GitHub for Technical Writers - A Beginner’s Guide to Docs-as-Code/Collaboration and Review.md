@@ -1,4 +1,4 @@
-# Collaboration and Review
+# Collaboration and review
 
 ## Overview
 
@@ -8,7 +8,7 @@ Use this section to create a pull request, review changes, respond to feedback, 
 
 ---
 
-## Understanding the Collaboration Workflow
+## Understand the collaboration workflow
 
 Review the collaboration cycle before following the individual steps.
 
@@ -29,7 +29,7 @@ Create a branch  →  Make changes  →  Push branch  →  Open pull request  �
 
 ---
 
-## What Is a Pull Request?
+## What is a pull request?
 
 A pull request, or *PR*, proposes changes from one branch and requests review before the changes are merged into the `main` branch.
 
@@ -43,7 +43,7 @@ Pull requests are the primary collaboration mechanism in a Docs-as-Code workflow
 
 ---
 
-## Creating a Pull Request
+## Create a pull request
 
 Before creating a pull request, check that you have:
 
@@ -51,13 +51,13 @@ Before creating a pull request, check that you have:
 - Committed all your changes to that branch
 - Pushed the branch to GitHub.
 
-### Steps to Create a Pull Request
+### Complete the pull request form
 
 1. Go to your repository on [github.com](https://github.com) and sign in.
 
-2. GitHub will display a banner at the top of the repository page indicating that your recently pushed branch is ready. Click **Compare & pull request**.
+2. GitHub displays a banner at the top of the repository page when your pushed branch is ready. Click **Compare & pull request**.
 
-   > **Note:** If the banner is not visible, select the **Pull requests** tab, then click **New pull request**. Use the **compare** dropdown to select your branch.
+   > **Note:** If the banner is not visible, click the **Pull requests** tab, then click **New pull request**. Use the **compare** dropdown to select your branch.
 
    ![Compare and pull request banner on the GitHub repository page](./Images/Pull%20Request.png)
 
@@ -65,7 +65,7 @@ Before creating a pull request, check that you have:
 
    | Field | Guidance |
    |---|---|
-| **Title** | Write a concise, descriptive title that summarizes the change (for example, `Add Git basics section with command reference`) |
+| **Title** | Write a concise, descriptive title that summarizes the change, such as `Add Git basics section with command reference`. |
    | **Description** | Explain what was changed, why it was changed, and any context the reviewer needs. Use Markdown to format clearly. |
    | **Reviewers** | Assign one or more collaborators to review the pull request |
 | **Labels** | Optionally add labels such as `documentation`, `in-review`, or `needs-edit` to help categorize the PR |
@@ -82,7 +82,7 @@ Before creating a pull request, check that you have:
 
 ---
 
-## Writing an Effective Pull Request Description
+## Write an effective pull request description
 
 The pull request description records the reader need, scope, and reason for the change. Reviewers use it to understand the proposed update before reading every changed line.
 
@@ -92,16 +92,16 @@ Use the following structure as a starting point:
 ## Summary
 Brief description of what this PR adds or changes.
 
-## What Changed
+## What changed
 - Added step-by-step instructions for creating a pull request
 - Updated the collaboration workflow diagram
 - Fixed broken cross-reference links in Section 3
 
-## Reason for Change
+## Reason for change
 Explain why this update was needed: for example, identify the content gap,
 product update, or reviewer feedback from a previous PR.
 
-## Review Notes
+## Review notes
 Call out anything the reviewer should pay particular attention to, 
 or any areas where you would like specific feedback.
 ```
@@ -110,22 +110,22 @@ or any areas where you would like specific feedback.
 
 ---
 
-## Reviewing a Pull Request
+## Review a pull request
 
 As a reviewer, check the proposed changes and provide clear, constructive feedback before the content is merged.
 
-### Accessing the Pull Request
+### Open the pull request
 
-1. Select the **Pull requests** tab in the repository.
+1. Click the **Pull requests** tab in the repository.
 2. Click the pull request you have been assigned to review.
-3. Select the **Files changed** tab to see a line-by-line comparison of what was added, modified, or removed.
+3. Click the **Files changed** tab to see a line-by-line comparison of what was added, modified, or removed.
 
    - Lines highlighted in **green** indicate additions.
    - Lines highlighted in **red** indicate deletions.
 
    ![Files changed tab showing a diff view with additions in green and deletions in red](./Images/Files%20changed%20tab.png)
 
-### Leaving Inline Comments
+### Leave inline comments
 
 1. In the **Files changed** view, hover over any line you want to comment on.
 2. Click the **blue plus icon** (`+`) that appears to the left of the line.
@@ -139,7 +139,7 @@ As a reviewer, check the proposed changes and provide clear, constructive feedba
 
 > **Tip:** Use **Start a review** rather than adding individual comments one by one. This prevents the author from receiving a separate notification for every comment and keeps the review thread organized.
 
-### Suggesting Specific Edits
+### Suggest specific edits
 
 Use a suggestion when the exact wording change is small and clear. The author can accept it as a commit.
 
@@ -158,7 +158,7 @@ Use a suggestion when the exact wording change is small and clear. The author ca
 
    > **Tip:** Use suggestions for small edits such as a typo, a sentence revision, or a formatting correction. For structural feedback, use a regular comment and explain the reasoning.
 
-### Submitting Your Review
+### Submit your review
 
 Once you have finished reviewing all the changed files:
 
@@ -178,7 +178,7 @@ Once you have finished reviewing all the changed files:
 
 ---
 
-## Responding to Review Feedback
+## Respond to review feedback
 
 When a reviewer requests changes, edit the same local branch and push the updates to the existing pull request.
 
@@ -202,11 +202,11 @@ When a reviewer requests changes, edit the same local branch and push the update
 
 ---
 
-## Merging a Pull Request
+## Merge a pull request
 
 Merge the pull request after the required reviews are approved and all conversations are resolved.
 
-### Merge Methods
+### Merge methods
 
 GitHub offers three merge methods. The recommended method depends on your team's workflow:
 
@@ -218,7 +218,7 @@ GitHub offers three merge methods. The recommended method depends on your team's
 
 > **Tip:** For documentation repositories, **Squash and merge** keeps the `main` branch history readable by combining intermediate commits into one completed change.
 
-### Steps to Merge
+### Merge the pull request
 
 1. On the pull request page, confirm that all required reviews are approved and all conversations are resolved.
 
@@ -234,7 +234,7 @@ GitHub offers three merge methods. The recommended method depends on your team's
 
 ---
 
-## Quick Reference: Collaboration Workflow
+## Collaboration workflow reference
 
 | Task | Where to Act |
 |---|---|

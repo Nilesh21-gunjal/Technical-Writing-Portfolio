@@ -2,6 +2,6 @@
 <topic id="shared-prereq">
   <title>Shared maintenance prerequisites</title>
   <body>
-    <p id="isolation">Complete TASK-SAFE-001 and record zero voltage, zero gauge differential, and zero shaft rotation before disassembly.</p>
+    <p id="isolation">Complete TASK-SAFE-001 before disassembly. The isolation record must show zero voltage, zero gauge differential, and zero shaft rotation.</p>
   </body>
 </topic>

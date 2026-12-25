@@ -15,10 +15,13 @@ The DITA files in this folder are a small topic-authoring prototype. They show t
 ## Editorial control
 
 - Use **pump** for the complete assembly, **motor** for the electrical drive, **bearing carrier** for the oil-containing support, and **seal cartridge** for the replaceable shaft seal.
-- Give one action per numbered step. Use the imperative, a complete sentence, and a period. Put the location or component before the action when needed to prevent work on the wrong part.
+- Apply ASD-STE100 Issue 9 to hardware terminology and procedure wording. Check general words for the approved part of speech and meaning. Keep necessary equipment and component names as technical terms.
+- Keep each procedure sentence to 20 words or fewer. Put one instruction in each sentence and use a separate numbered step for each sequential action. Start instructions with an imperative verb.
+- Put a required condition before the command when the reader must know it first. Use notes for information only; put actions, limits, and required results in the procedure or safety instruction.
+- Use American English spelling in the hardware sample.
 - State prerequisites, tools, consumables, PPE, acceptance criteria, and records outside the numbered action list.
-- Use SI units and a space between the number and unit. State the measurement point and operating condition with each limit.
-- Put model and serial-number effectivity at the point of use. Do not rely on colour or a visual alone to communicate a condition.
+- Use SI units and a space between the number and unit. State the measurement point and operating condition with each limit. These are project rules; ASD-STE100 does not set unit or layout conventions.
+- Put model and serial-number effectivity at the point of use. Do not rely on color or a visual alone to communicate a condition.
 - Cross-reference stable section, table, and figure numbers. Keep SVG titles and descriptions for nonvisual readers.
 - Treat part numbers, torque values, wear limits, and service intervals as controlled data. Change impact review must update every linked task, figure, table, and output copy.
-- Procedure wording follows the numbered-step, parallel-structure, complete-sentence conventions in the supplied Microsoft Manual of Style (4th edition, Chapter 6). Formal ASD-STE100 conformance requires a separate licensed editorial assessment.
+- The manual applies ASD-STE100 Issue 9 to procedure wording and terminology. The fictional specifications and safety instructions require engineering review before anyone could use them as operating guidance. This portfolio sample has no independent engineering approval or formal STE-conformance certification.

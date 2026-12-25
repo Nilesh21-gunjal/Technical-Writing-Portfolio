@@ -63,7 +63,7 @@ def main():
     acronym_terms = len(re.findall(r'<th scope="row">', acronyms))
     if acronym_terms < 30:
         problems.append(f"Acronym list needs at least 30 entries, found {acronym_terms}")
-    if source.count("Portfolio Demonstration Manual - Equipment and specifications are fictional and created for technical writing demonstration purposes.") != 1:
+    if source.count("Portfolio demonstration manual. Equipment and specifications are fictional. This sample is not approved for maintenance work.") != 1:
         problems.append("Cover disclaimer must appear exactly once")
     if "MANUAL_SECTIONS_CONTINUE" in source or "ILLUSTRATED_ASSEMBLIES_CONTINUE" in source:
         problems.append("Unfinished publication marker")

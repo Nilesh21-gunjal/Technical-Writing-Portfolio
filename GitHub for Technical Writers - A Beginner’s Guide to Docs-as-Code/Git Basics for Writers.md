@@ -1,4 +1,4 @@
-# Git Basics for Writers
+# Git basics for writers
 
 ## Overview
 
@@ -8,7 +8,7 @@ This section covers the commands used to check files, stage changes, commit upda
 
 ---
 
-## The Git Documentation Workflow
+## The Git documentation workflow
 
 For a documentation update, use this sequence: edit the files, stage the intended changes, commit them, and push the branch to GitHub.
 
@@ -27,9 +27,9 @@ Edit files  →  Stage changes  →  Commit changes  →  Push to GitHub
 
 ---
 
-## Essential Git Commands
+## Essential Git commands
 
-### Checking Repository Status
+### Check repository status
 
 Run `git status` before editing or staging. It shows modified files, staged files, and whether the local branch is ahead of or behind GitHub.
 
@@ -60,7 +60,7 @@ Untracked files:
 
 ---
 
-### Staging Changes
+### Stage changes
 
 Stage the files that belong in the next commit. You can stage one file, several files, or all current changes.
 
@@ -86,7 +86,7 @@ git add .
 
 ---
 
-### Committing Changes
+### Commit changes
 
 A commit records the staged changes in the repository history. Write a message that states what changed and why.
 
@@ -115,7 +115,7 @@ Commit messages give reviewers a short record of how the documentation changed. 
 
 ---
 
-### Pushing Changes to GitHub
+### Push changes to GitHub
 
 After committing locally, push the branch to GitHub so collaborators can review the change.
 
@@ -141,7 +141,7 @@ For subsequent pushes on the same branch, `git push` alone is sufficient.
 
 ---
 
-### Pulling Updates from GitHub
+### Pull updates from GitHub
 
 Before starting new work, pull the latest remote changes when other contributors may have updated the branch.
 
@@ -155,7 +155,7 @@ git pull
 
 ---
 
-### Viewing Commit History
+### View commit history
 
 To review the history of changes made to a repository, use the log command:
 
@@ -197,17 +197,17 @@ git log --oneline
 
 ---
 
-## Working with Branches
+## Work with branches
 
 Use a branch to draft or revise content without changing the published documentation. Merge the branch after review and approval.
 
-### Why Branches Matter for Technical Writers
+### Why branches matter for technical writers
 
 - You can draft and revise content without risking the stability of the live documentation.
 - Reviewers can see exactly what has changed before it is published.
 - Multiple writers can work on different topics simultaneously without overwriting each other's work.
 
-### Creating and Switching to a New Branch
+### Create and switch to a branch
 
 ```bash
 git checkout -b <branch-name>
@@ -221,7 +221,7 @@ git checkout -b update-git-basics-section
 
 >  **Tip:** Name branches after the specific task or topic you are working on (for example, `add-troubleshooting-section` or `fix-image-paths`). Avoid generic names like `updates` or `my-branch`.
 
-### Checking Which Branch You Are On
+### Check which branch you are on
 
 ```bash
 git branch
@@ -234,7 +234,7 @@ The active branch is marked with an asterisk (`*`):
   main
 ```
 
-### Switching Between Branches
+### Switch between branches
 
 ```bash
 git checkout <branch-name>
@@ -250,7 +250,7 @@ git checkout main
 
 ---
 
-## Quick Reference: Essential Git Commands
+## Essential Git command reference
 
 | Command | Purpose |
 |---|---|

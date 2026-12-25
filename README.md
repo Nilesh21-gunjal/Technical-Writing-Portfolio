@@ -84,7 +84,7 @@ I use this workflow when I start or update a documentation set:
 | Version control | Git, GitHub, GitLab, branches, pull requests, review workflows |
 | Collaboration | Jira, Confluence, Microsoft Word, Outlook, Agile/Scrum, SDLC, DDLC |
 | Structured authoring | PTC Arbortext, Adobe FrameMaker, conref, single sourcing, conditional content |
-| Quality and style | Microsoft Manual of Style, ASD-STE100 principles, terminology management, peer review |
+| Quality and style | [Editorial standards](./docs/editorial-standards.md): MSTP and Google guidance for software; ASD-STE100 Issue 9 for hardware procedures; terminology review and peer review |
 | AI & Content Ops | RAG-ready Markdown, semantic chunking, metadata governance, Vale linting, OpenAPI 3.0 validation, human-in-the-loop AI drafting |
 
 ## Professional experience
@@ -107,7 +107,7 @@ I use this workflow when I start or update a documentation set:
 ### Technical Writer, Cyient Ltd. | Client: Honeywell
 **June 2021 – August 2022 · Hyderabad**
 
-Created and revised maintenance manuals, service bulletins, service information letters, temporary revisions, parts catalogues, and illustrated parts lists from engineering source data. Analyzed requirements, estimated documentation effort, created illustrations, and tracked source-data queries through Jira.
+Created and revised maintenance manuals, service bulletins, service information letters, temporary revisions, parts catalogs, and illustrated parts lists from engineering source data. Analyzed requirements, estimated documentation effort, created illustrations, and tracked source-data queries through Jira.
 
 ### Technical Writer, Microgenesis CADsoft Pvt. Ltd. | Client: Flowserve
 **December 2020 – June 2021 · Bengaluru**

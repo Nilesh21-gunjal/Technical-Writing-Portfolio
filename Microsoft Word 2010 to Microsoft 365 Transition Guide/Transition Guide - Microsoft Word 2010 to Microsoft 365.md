@@ -1,182 +1,141 @@
-# Transition Guide: Microsoft Word 2010 to Microsoft 365
+# Word 2010 to Microsoft 365 transition guide
 
-## 📘 Overview
+## Overview
 
 Use this guide to move common document tasks from **Microsoft Word 2010** to **Microsoft 365 Word**. It identifies the feature or workflow used for each task.
 
-The procedures cover cloud storage, real-time collaboration, and the AI-assisted tools listed in this sample.
+The procedures cover cloud storage, real-time collaboration, and the tools listed in this sample. Treat the menu paths and feature names as examples; verify them in the Word edition and update channel that you document.
 
 ---
 
-## 🎯 Purpose
+## Purpose
 
 This guide enables users to:
 
-- Understand differences between Word 2010 and Microsoft 365  
-- Learn modern features and productivity tools  
-- Perform common tasks efficiently  
-- Use cloud-based collaboration features  
+- Understand the differences between Word 2010 and Microsoft 365.
+- Learn about newer features and productivity tools.
+- Complete common document tasks.
+- Use cloud-based collaboration features.
 
 ---
 
-## 👥 Target Audience
+## Target audience
 
 This guide is intended for:
 
-- Users transitioning from Word 2010  
-- Office professionals and students  
-- Users unfamiliar with Microsoft 365 features  
+- Users transitioning from Word 2010.
+- Office professionals and students.
+- Users who are unfamiliar with Microsoft 365 features.
 
 ---
 
-## ✨ What’s New in Microsoft 365 Word
+## Microsoft 365 Word features in this sample
 
-- **Cloud Integration:** access documents through OneDrive.  
-- **Real-time Collaboration:** work on one document with other users.  
-- **Modern Interface:** use the updated ribbon and user interface.  
-- **AI-powered Features:** use Editor, Dictation, and Smart Lookup.  
-- **Automatic Updates:** receive ongoing feature updates.  
+- **Cloud integration:** Access documents through OneDrive.
+- **Real-time collaboration:** Work on one document with other users.
+- **Updated interface:** Use the ribbon and user interface in your Word edition.
+- **Writing and dictation tools:** Use Editor, Dictation, and other tools available in your edition.
+- **Updates:** Receive feature updates through your Microsoft 365 plan.
 
----
+## 1. Save documents to OneDrive
 
-# 1. Save Documents to OneDrive
+Microsoft 365 lets you save documents to OneDrive.
 
-## Overview
-Microsoft 365 allows documents to be saved in the cloud using OneDrive.
+1. Open the document.
+2. Click **File**, then click **Save As**.
+3. Select **OneDrive (Personal or Organization)**.
+4. Type a file name.
+5. Click **Save**.
 
-## Steps
+**Result:** Word saves the document to OneDrive. You can open it from another device that has access to the account.
 
-1. Open the document  
-2. Click **File > Save As**  
-3. Select **OneDrive (Personal or Organization)**  
-4. Enter a file name  
-5. Click **Save**  
+## 2. Collaborate in real time
 
-## Result
-The document is saved to OneDrive and can be accessed from any device.
+You and other users can edit the same document at the same time.
 
----
-
-# 2. Collaborate in Real Time
-
-## Overview
-Multiple users can edit the same document simultaneously.
-
-## Steps
-
-1. Open the document  
-2. Click **Share**  
+1. Open the document.
+2. Click **Share**.
 
 ![Share option](Images/Share%20option.jpg)
 
-3. Enter email addresses  
-4. Set permissions (**Edit / View / Review**)  
+3. Type the collaborators' email addresses.
+4. Select the required permission, such as **Edit**, **View**, or **Review**.
 
 ![Edit option](Images/edit%20option.jpg)
 
-5. Click **Send**  
+5. Click **Send**.
 
-## Result
-Collaborators can edit the document in real time.
+**Result:** The invited collaborators can open the document with the permission you assigned.
 
----
+## 3. Use dictation
 
-# 3. Use Dictation (Speech-to-Text)
+Dictation converts your speech into text.
 
-## Overview
-Dictation converts spoken words into text.
+1. Click **Home**, then click **Dictate**.
+2. Speak into your microphone.
+3. Click **Stop Dictation**.
 
-## Steps
+**Result:** Word adds the recognized speech to the document.
 
-1. Click **Home > Dictate**  
-2. Speak into your microphone  
-3. Click **Stop Dictation**  
+## 4. Customize the interface
 
-## Result
-Your speech is converted into text in the document.
+Use these examples to customize the ribbon or change the display theme.
 
----
+### Customize the ribbon
 
-# 4. Customize the Interface
+1. Click **File**, then click **Options**.
+2. Click **Customize Ribbon**.
+3. Select or clear the tools that you want to show.
+4. Click **OK**.
 
-## Overview
-You can customize the ribbon and enable dark mode.
+### Change the display theme
 
-### Customize Ribbon
+1. Click **File**, then click **Options**.
+2. Click **General**.
+3. Select **Dark Gray** or **Black**.
+4. Click **OK**.
 
-1. Click **File > Options > Customize Ribbon**  
-2. Select or remove tools  
-3. Click **OK**  
+## 5. Apply a sensitivity label
 
-### Enable Dark Mode
+Sensitivity labels classify documents and can apply protection settings that your organization configures.
 
-1. Click **File > Options > General**  
-2. Select **Dark Gray** or **Black**  
-3. Click **OK**  
+1. Open the document.
+2. Click **Sensitivity**.
+3. Select the label that your organization requires, such as **Confidential**.
 
----
+**Result:** Word applies the settings associated with the selected label.
 
-# 5. Apply Security Labels
+## 6. Use a template
 
-## Overview
-Sensitivity labels protect confidential information.
+1. Click **File**, then click **New**.
+2. Search for a template or browse the available templates.
+3. Select a template, then click **Create**.
 
-## Steps
+**Result:** Word creates a document from the selected template.
 
-1. Open the document  
-2. Click **Sensitivity**  
-3. Select a label (e.g., Confidential)  
+## 7. Insert an Excel table
 
-## Result
-The document is protected based on the selected label.
+1. Copy a table in Excel.
+2. In Word, click **Paste**, then click **Paste Special**.
+3. Select **Microsoft Excel Worksheet Object**.
 
----
+## 8. Use a lookup tool
 
-# 6. Use Templates
+1. Select a word in the document.
+2. Right-click the selected word.
+3. Click **Smart Lookup** if your Word edition includes this command.
+4. Review the results.
 
-## Steps
-
-1. Click **File > New**  
-2. Search or browse templates  
-3. Click **Create**  
-
-## Result
-A new document is created using a predefined template.
-
----
-
-# 7. Integrate with Other Microsoft Apps
-
-## Example: Insert Excel Table
-
-1. Copy table from Excel  
-2. In Word, click **Paste > Paste Special**  
-3. Select **Microsoft Excel Worksheet Object**  
-
----
-
-# 8. Use Smart Features
-
-## Steps
-
-1. Highlight a word  
-2. Right-click → **Smart Lookup**  
-3. View results  
-
----
-
-## 🧠 Documentation Approach
+## Documentation approach
 
 This guide demonstrates:
 
-- **Task-based authoring:** step-by-step instructions.  
-- **Topic-based structure:** modular sections.  
-- **User-focused writing:** procedures organized around common tasks.  
-- **Clear and concise language:** short instructions and expected results.  
+- **Task-based authoring:** Procedures follow a task sequence.
+- **Topic-based structure:** Sections group related information.
+- **User-focused writing:** Procedures support common user tasks.
+- **Clear and concise language:** Instructions include short steps and expected results.
 
----
-
-## 🛠 Tools Used
+## Tools used
 
 - Microsoft Word  
 - Markdown (Docs-as-Code for portfolio)  

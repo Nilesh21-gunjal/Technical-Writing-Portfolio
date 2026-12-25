@@ -1,4 +1,4 @@
-# Case Study: Aviation and Industrial Documentation
+# Case study: aviation and industrial documentation
 
 > This case study is intentionally NDA-safe. It describes the documentation challenge, approach, and outcome without reproducing customer data, proprietary manuals, or employer performance metrics.
 
@@ -9,7 +9,7 @@
 | **Documentation challenge** | Convert approved engineering changes and source data into maintenance and service content that technicians can use safely and reviewers can trace. |
 | **Primary audiences** | Maintenance technicians, service engineers, installation teams, engineering reviewers, and quality reviewers. |
 | **My role** | Analyze change impact, author and revise procedures, coordinate technical queries, support illustrations, and prepare deliverables for review. |
-| **Content types** | Maintenance manuals, service instructions, installation and operation manuals, service bulletins, technical reports, and illustrated parts catalogues. |
+| **Content types** | Maintenance manuals, service instructions, installation and operation manuals, service bulletins, technical reports, and illustrated parts catalogs. |
 | **Working model** | Structured authoring, controlled language, engineering-source traceability, and SME review. |
 
 ## Audience
@@ -55,3 +55,5 @@ In this sample, the workflow connects an engineering change to the affected main
 | **Maintainability** | Structured authoring and controlled language supported consistent updates, reuse, and translation preparation. |
 
 No measured customer or employer impact is claimed here. Any future metric would need an approved source, baseline, and reporting period before it could be added.
+
+The separate fictional VSH-450 service manual applies ASD-STE100 Issue 9 to hardware procedure wording and terminology. Its equipment, limits, and service data are demonstration content, not verified product instructions.

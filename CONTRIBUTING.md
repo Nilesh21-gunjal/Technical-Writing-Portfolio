@@ -10,6 +10,8 @@ This repository is a public technical-writing portfolio. Treat every contributio
 
 ## Make a documentation change
 
+Follow the portfolio's [editorial standards](docs/editorial-standards.md): use MSTP and Google guidance for software samples and ASD-STE100 for the hardware sample.
+
 1. Create a focused branch.
 2. Update the OpenAPI contract before changing generated reference claims.
 3. Add or update a task guide, example, or support page when a developer workflow changes.

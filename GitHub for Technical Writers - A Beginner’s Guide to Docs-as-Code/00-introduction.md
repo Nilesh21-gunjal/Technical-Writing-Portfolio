@@ -1,4 +1,4 @@
-# Introduction to GitHub for Technical Writers
+# Introduction to GitHub for technical writers
 
 **Type:** Concept
 **Audience:** Technical writers with no prior Git or GitHub experience
@@ -70,4 +70,4 @@ By the end of this guide, you will have:
 
 ## Next topic
 
-Continue to [Getting Started with GitHub](./Getting%20Started.md) to create your account and configure your environment.
+Continue to [Getting started with GitHub](./Getting%20Started.md) to create your account and configure your environment.

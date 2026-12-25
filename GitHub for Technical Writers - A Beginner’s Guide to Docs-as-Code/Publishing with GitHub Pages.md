@@ -1,4 +1,4 @@
-# Publishing with GitHub Pages
+# Publish with GitHub Pages
 
 ## Overview
 
@@ -33,4 +33,4 @@ If the page loads but an API specification does not, confirm that the page and Y
 
 ## Next topic
 
-Continue to [Best Practices](./Best%20Practices.md).
+Continue to [Best practices](./Best%20Practices.md).

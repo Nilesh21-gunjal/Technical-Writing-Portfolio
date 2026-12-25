@@ -1,4 +1,4 @@
-# GitHub for Technical Writers: Docs-as-Code Guide
+# GitHub for technical writers: Docs-as-Code guide
 
 This guide takes technical writers through authoring, review, and publishing in a GitHub-based workflow.
 
@@ -14,6 +14,7 @@ The guide includes:
 - Concept, task, and reference information types
 - Scannable command tables and troubleshooting by failure mode
 - A documentation workflow managed through Git and pull requests
+- Editorial guidance based on the portfolio's software documentation standards
 
 ## Contents
 

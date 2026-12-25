@@ -1,4 +1,4 @@
-# Responsible AI Documentation Workflow
+# Responsible AI documentation workflow
 
 > Independent portfolio sample. This workflow defines how a technical writer can use generative AI for bounded assistance while keeping human accountability, source fidelity, privacy, security, accessibility, and traceability in the process.
 

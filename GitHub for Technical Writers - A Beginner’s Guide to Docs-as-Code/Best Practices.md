@@ -1,4 +1,4 @@
-# Docs-as-Code Best Practices
+# Docs-as-Code best practices
 
 ## Write for the task
 

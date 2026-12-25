@@ -1,4 +1,4 @@
-# Refund API Writing Sample
+# Refund API writing sample
 
 > This independent portfolio sample uses fictional endpoints, data, quotas, and events. It contains API-reference structure, examples, error handling, and webhook guidance. It is unrelated to the Device Operations API sample.
 
@@ -92,7 +92,7 @@ The fictional `201 Created` response is:
 
 The standalone scenario includes the fictional events `refund.created`, `refund.succeeded`, and `refund.failed`. A webhook consumer would return `200 OK` after successful processing, verify the signature, and handle duplicate delivery safely.
 
-For this separate writing sample only, the fictional API permits 100 requests per minute per account and returns `X-RateLimit-Limit`, `X-RateLimit-Remaining`, and `X-RateLimit-Reset`. Do not apply these rules to Device Operations API documentation.
+For this separate writing sample only, the fictional API permits 100 requests per minute per account and returns `X-RateLimit-Limit`, `X-RateLimit-Remaining`, and `X-RateLimit-Reset`. Do not apply these rules to the Device Operations API sample.
 
 ## Code examples
 

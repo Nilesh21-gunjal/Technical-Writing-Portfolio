@@ -1,4 +1,4 @@
-# Device Operations API v2.1.0: Release Notes
+# Device Operations API v2.1.0 release notes
 
 **Release date:** October 5, 2026  
 **Audience:** Platform administrators, integration developers, and operations teams
@@ -13,11 +13,11 @@ Version 2.1.0 adds alert-resolution support, improves telemetry queries, and sta
 
 ### Resolve alerts through the API
 
-Authorized clients can resolve an open or acknowledged alert by calling `POST /devices/{device_id}/alerts/{alert_id}/resolve`. Clients can include an optional resolution note for the operations history.
+Authorized clients can resolve an open or acknowledged alert with `POST /devices/{device_id}/alerts/{alert_id}/resolve`. A client can include an optional resolution note in the operations history.
 
 ### Filter telemetry by metric
 
-The telemetry endpoint now accepts a `metric` query parameter in addition to the required `from` and `to` timestamps. Requests can also use pagination to keep response sizes predictable.
+The telemetry endpoint accepts a `metric` query parameter in addition to the required `from` and `to` timestamps. Clients can also use pagination to keep response sizes predictable.
 
 ### Standard error response
 
@@ -51,7 +51,7 @@ Validation and authorization errors now use the same response shape:
 - Version 2.1.0 is backward compatible with v2 clients.
 - No request fields were removed or renamed.
 - Clients that parse error messages should migrate to the structured `error.code` field.
-- Review rate-limit handling before increasing polling frequency.
+- Review rate-limit handling before you increase polling frequency.
 
 ## Known issue
 
