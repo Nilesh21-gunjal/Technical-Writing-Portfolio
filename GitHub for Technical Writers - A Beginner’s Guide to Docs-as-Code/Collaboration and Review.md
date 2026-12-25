@@ -47,7 +47,7 @@ Pull requests are the primary collaboration mechanism in a Docs-as-Code workflow
 
 Before creating a pull request, check that you have:
 
-- Created a branch for your changes (see [Git Basics for Writers](./Git%20Basics%20for%20Writers.md#working-with-branches))
+- Created a branch for your changes (see [Git Basics for Writers](./Git%20Basics%20for%20Writers.md#work-with-branches))
 - Committed all your changes to that branch
 - Pushed the branch to GitHub.
 
