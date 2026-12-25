@@ -12,7 +12,11 @@
 | **Content types** | Maintenance manuals, service instructions, installation and operation manuals, service bulletins, technical reports, and illustrated parts catalogues. |
 | **Working model** | Structured authoring, controlled language, engineering-source traceability, and SME review. |
 
-## Context and challenge
+## Audience
+
+Maintenance technicians, service engineers, installation teams, engineering reviewers, and quality reviewers who need task-ready content with traceable source information.
+
+## Challenge
 
 I created and revised maintenance, service, installation, and illustrated-parts documentation for aviation and industrial equipment programs. A single engineering change can affect a procedure, safety information, illustrations, part references, and cross-references in more than one deliverable.
 
@@ -34,7 +38,7 @@ The documentation challenge was to make each affected task accurate, scannable, 
 4. Review terminology, warnings, references, figures, and revision impact for completeness and consistency.
 5. Resolve SME feedback, record final decisions, and verify the deliverable against the approved change request.
 
-## Outcomes and evidence
+## Evidence and outcome
 
 ### Documentation outcome
 
@@ -50,6 +54,4 @@ In this sample, the workflow connects an engineering change to the affected main
 | **Review readiness** | Terminology, warnings, figures, references, and revision impact were checked before delivery. |
 | **Maintainability** | Structured authoring and controlled language supported consistent updates, reuse, and translation preparation. |
 
-## How I would quantify impact with approved data
-
-I do not publish employer or customer metrics without permission. To add evidence to this case study, I need [NEEDS REAL DETAIL: an approved metric, baseline, reporting period, and source].
+No measured customer or employer impact is claimed here. Any future metric would need an approved source, baseline, and reporting period before it could be added.
