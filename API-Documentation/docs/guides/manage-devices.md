@@ -36,12 +36,12 @@ curl --request DELETE "http://127.0.0.1:4010/devices/DEV-2024-001842" \
   --header "Authorization: Bearer YOUR_ACCESS_TOKEN"
 ```
 
-The expected response is `204 No Content`.
+The API returns `204 No Content`.
 
 ## Recover from failures
 
 - If the device ID does not exist or is not available to the caller, the API returns `404 resource_not_found`.
-- If a PATCH request includes a non-mutable field or an unsupported status, correct the request and retry it after reviewing the `422 validation_failed` response.
+- If a `PATCH` request includes an immutable field or an unsupported status, review the `422 validation_failed` response, correct the request, and retry.
 - If the request receives `429 rate_limit_exceeded`, wait for the number of seconds in `Retry-After` before retrying.
 
 ## Related information

@@ -6,11 +6,11 @@ Request a new token from `POST /auth/token` and send it in the `Authorization` h
 
 ## I receive `409 duplicate_external_id`
 
-The `external_id` is already registered. Retrieve the existing device or use a different external ID. Do not retry the same registration unchanged.
+The `external_id` is already registered. Retrieve the existing device or provide a different `external_id`. Do not retry the same registration unchanged.
 
 ## I receive `422 validation_failed`
 
-Read `error.message` to identify the field or business rule that failed. Confirm the documented field format, enum values, and mutable-field restrictions in the [API reference](../reference/api-reference.md), then resend a corrected request.
+Read `error.message` to identify the field or business rule that failed. Verify the field format, enum values, and mutable-field restrictions in the [API reference](../reference/api-reference.md), then resend a corrected request.
 
 ## I receive no telemetry from the local mock
 

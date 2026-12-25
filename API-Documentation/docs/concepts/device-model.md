@@ -37,13 +37,13 @@ The API defines three operational status values:
 | `active` | The device is active. |
 | `maintenance` | The device is temporarily in maintenance. |
 
-Use `PATCH /devices/{device_id}` to update the `name` or `status`. The API does not allow changes to the external ID, device type, site, manufacturer, model, or communication protocol after registration.
+Use `PATCH /devices/{device_id}` to update `name` or `status`. The API does not allow changes to `external_id`, `device_type`, `site`, `manufacturer`, `model`, or `communication_protocol` after registration.
 
 Use `DELETE /devices/{device_id}` to set the status to `inactive`. The operation returns `204 No Content` and does not delete audit history.
 
 ## Work with timestamps
 
-All documented timestamps are UTC timestamps in RFC 3339 date-time format, such as `2026-10-01T09:00:00Z`.
+All documented timestamps are UTC values in RFC 3339 date-time format, such as `2026-10-01T09:00:00Z`.
 
 ## Related tasks
 

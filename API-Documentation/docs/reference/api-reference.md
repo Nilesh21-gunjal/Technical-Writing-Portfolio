@@ -1,10 +1,10 @@
 # Interactive API reference
 
-Use this reference for endpoint parameters, schemas, request bodies, response examples, and documented status codes. The content below is generated from the validated OpenAPI 3.0.3 source.
+Use this reference for endpoint parameters, schemas, request bodies, response examples, and documented status codes. The content below is generated from the validated OpenAPI `3.0.3` source.
 
 <div class="portfolio-note" markdown>
 
-**Before you use a request example:** select the local Prism server when reviewing the sample. The fictional production-style URL does not accept requests. Try-it-out controls are intentionally disabled because this is a public portfolio sample, not a live service.
+**To review a request example:** select the local Prism server in the server selector. The fictional production-style URL does not accept requests. Try-it-out controls are disabled because this is a public portfolio sample, not a live service.
 
 </div>
 

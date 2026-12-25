@@ -9,7 +9,7 @@ Use these query parameters on supported collection operations:
 | Parameter | Required | Rules |
 |---|---:|---|
 | `page` | No | Starts at `1`. The default is `1`. |
-| `per_page` | No | Selects the number of records per page. Use a value from `1` through `100`; the default is `20`. |
+| `per_page` | No | Sets the number of records per page. Use a value from `1` through `100`; the default is `20`. |
 
 The `pagination` object returns `page`, `per_page`, `total_items`, and `total_pages` so that a client can determine whether to request another page.
 

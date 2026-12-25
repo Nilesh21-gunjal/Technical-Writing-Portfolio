@@ -29,7 +29,7 @@ Alert severity can be `info`, `warning`, or `critical`. A resolved alert cannot 
 
 ## Usage summaries
 
-`GET /devices/{device_id}/usage-summary` returns one aggregate for one metric over a requested time range. The `from` timestamp is inclusive and the `to` timestamp is exclusive. The response includes the selected metric, time range, numeric `total`, and its `unit`.
+`GET /devices/{device_id}/usage-summary` returns one aggregate for one metric over a requested time range. The `from` timestamp is inclusive, and the `to` timestamp is exclusive. The response includes the requested metric, time range, numeric `total`, and its `unit`.
 
 ## Related tasks
 

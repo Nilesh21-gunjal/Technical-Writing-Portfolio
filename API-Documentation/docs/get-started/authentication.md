@@ -40,7 +40,7 @@ curl --request GET "http://127.0.0.1:4010/devices" \
 
 | Status | Error code | What to do |
 |---:|---|---|
-| `400` | `invalid_request` | Confirm that `client_id` and `client_secret` are present in the token request. |
+| `400` | `invalid_request` | Verify that `client_id` and `client_secret` are present in the token request. |
 | `401` | `invalid_client` | Confirm that the client credential pair is valid. |
 | `401` | `invalid_token` | Request a new token and send it with the `Bearer` scheme. |
 

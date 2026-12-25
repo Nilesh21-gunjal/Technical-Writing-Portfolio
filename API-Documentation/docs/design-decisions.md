@@ -28,7 +28,7 @@ The contract describes page-based navigation, limits `per_page` to 1 through 100
 
 ## Keep versioning and deprecation visible
 
-The sample exposes version `2.1.0` in the OpenAPI `info` object and uses `/v2` in the fictional server URL. The [versioning and deprecation policy](operations/versioning.md) is clearly labeled as a portfolio design policy rather than a claim about a live service.
+The sample exposes version `2.1.0` in the OpenAPI `info` object and uses `/v2` in the fictional server URL. The [versioning and deprecation policy](operations/versioning.md) is labeled as a portfolio design policy, not a claim about a live service.
 
 ## Validate the documentation as code
 

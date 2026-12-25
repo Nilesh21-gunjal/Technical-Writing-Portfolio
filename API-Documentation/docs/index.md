@@ -1,6 +1,6 @@
 # Device Operations API
 
-I organized this fictional, public-safe API documentation set around the tasks a developer needs to complete: onboarding, device registration, telemetry, alerts, usage reporting, reference lookup, and error recovery.
+This portal organizes a fictional, public-safe API documentation set around the tasks developers need to complete: onboarding, device registration, telemetry, alerts, usage reporting, reference lookup, and error recovery.
 
 <div class="portfolio-note" markdown>
 
@@ -13,7 +13,7 @@ I organized this fictional, public-safe API documentation set around the tasks a
 
 ## What you can review
 
-- The validated OpenAPI 3.0.3 contract with 10 documented operations across five resource areas.
+- The validated OpenAPI `3.0.3` contract with 10 documented operations across five resource areas.
 - Human-written onboarding, concepts, task guides, a tutorial, and troubleshooting content alongside generated reference.
 - Copy-ready cURL, Python, and JavaScript examples, plus a Postman collection and a local Prism mock.
 - Documentation decisions for versioning, errors, pagination, sample safety, and docs-as-code quality checks.
@@ -34,9 +34,9 @@ I organized this fictional, public-safe API documentation set around the tasks a
 The portal separates material by reader need:
 
 - **Get started** helps a new developer make a first request.
-- **Concepts** explain the resource model before the reader chooses an endpoint.
+- **Concepts** explain the resource model before the reader uses an endpoint.
 - **Guides and the tutorial** support a concrete integration task.
-- **Reference** is generated from the OpenAPI contract and is paired with human-written operational guidance.
+- The OpenAPI contract generates the **reference**; human-written operational guidance adds task context.
 - **Support** explains terms, common questions, and recovery steps.
 
 ## Source and validation

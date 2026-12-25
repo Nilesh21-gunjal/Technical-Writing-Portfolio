@@ -5,8 +5,8 @@ Register a device before you request its telemetry, alerts, or usage summary. Re
 ## Before you begin
 
 - Obtain a bearer token as described in [Authentication](../get-started/authentication.md).
-- Choose an `external_id` that is unique within this API sample.
-- Collect the device type, site, manufacturer, model, and communication protocol.
+- Use an `external_id` that is unique within this API sample.
+- Collect `device_type`, `site`, `manufacturer`, `model`, and `communication_protocol` values.
 
 ## Send the registration request
 
@@ -37,9 +37,9 @@ The server generates `id`, `created_at`, and `updated_at`. It sets `status` to `
 
 | Status | Error code | Recovery |
 |---:|---|---|
-| `400` | `invalid_request` | Check that the JSON body is well formed. |
+| `400` | `invalid_request` | Verify that the JSON body is well formed. |
 | `401` | `invalid_token` | Request a new token and send it as `Bearer YOUR_ACCESS_TOKEN`. |
-| `409` | `duplicate_external_id` | Use the existing device record or choose a different external ID. |
+| `409` | `duplicate_external_id` | Use the existing device record or provide a different `external_id`. |
 | `422` | `validation_failed` | Correct the field that violates a documented format, enum, or business rule. |
 
 ## Use tested examples

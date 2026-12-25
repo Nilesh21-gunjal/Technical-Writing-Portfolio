@@ -47,7 +47,7 @@ The example response contains a `data` array and a `pagination` object. The devi
 
 ## Use Python or JavaScript
 
-Use the same request in your preferred language. These examples use only the local mock URL and fictional bearer token.
+In your preferred language, send the same request. These examples use only the local mock URL and example bearer token.
 
 === "Python"
 

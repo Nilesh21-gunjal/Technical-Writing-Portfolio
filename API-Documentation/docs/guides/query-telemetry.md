@@ -6,7 +6,7 @@ Retrieve measurements for one device and time range with `GET /devices/{device_i
 
 - Obtain a bearer token.
 - Identify the API-assigned device ID.
-- Choose a UTC start and end time. The `from` boundary is inclusive and the `to` boundary is exclusive.
+- Set UTC values for `from` and `to`. The `from` boundary is inclusive, and the `to` boundary is exclusive.
 
 ## Request telemetry
 
